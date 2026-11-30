@@ -14,20 +14,25 @@ Every year, thousands of people are diagnosed with blood cancer. Many of them de
 stem cell donation—and maybe **YOU** are the person who can give your
 genetic twin a second chance at life.
 
+
 Signing up is easy:
 
 ✅ When? Tuesday, Dec. 8
+
 ✅ Where? University lobby
+
 ✅ How long? Max. 10 minutes
+
 ✅ How? Cheek swab
+
 
 Why is this important?
 
 • A stem cell donation is often the only chance for a cure for blood cancer.
+
 • Everyone who registers increases the chance of finding a matching donor.
 
-**Be part of the solution and join us!** Every registration counts. Bring your friends
-and together let’s take a stand against blood cancer!
+**Be part of the solution and join us!** Every registration counts. Bring your friends and together let’s take a stand against blood cancer!
 We at the **AIAS College Group (Students Against Blood Cancer)** look forward to seeing you
 and will be on hand to answer any questions! – Together, we can save lives!
 

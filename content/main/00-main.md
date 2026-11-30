@@ -2,7 +2,7 @@
 title: "Liebe Kommiliton:innen,"
 ---
 
-wir hoffen, ihr hattet einen guten Start ins neue Semester.
+die Winterpause und das neue Jahr nahen. Wir wünschen euch eine schöne (und hoffentlich nicht allzu stressige) Zeit. 
 
 ## Aktuelles
 
@@ -12,7 +12,7 @@ wir hoffen, ihr hattet einen guten Start ins neue Semester.
   Deshalb suchen wir kreative Köpfe und Hände unter euch. Mitmachen können alle Studierenden, Künstler:innen, Kollektive und Initiativen. Bis zu 100 € Materialkosten werden erstattet.
   Wir haben die Einreichungsfrist verlängert. Das ist eure Chance, euch und eure Kunst an einer der Wände zu verewigen!
 
-  ❗️**Einreichungsfrist: 30.11.2026**
+  ❗️**Einreichungsfrist: 31.12.2026**
 
   Du hast Interesse, mitzumachen? Mehr Infos findest du [auf unserer Webseite](https://www.stuve-uni-kn.de/ausschreibung-bunte-arche/).
   <div class="flex-grid slot">
@@ -35,7 +35,7 @@ Insbesondere suchen wir Menschen für:
 
 - Ausschuss für Lehre und Weiterbildung
 - Teaching Innovation Fund
-- Sektionsräte
+- Zentraler Prüfungsausschuss
 
 Mehr Informationen zu diesen und weiteren Gremien und wie ihr euch bewerben könnt, findet ihr [auf unserer Webseite](https://www.stuve-uni-kn.de/mitmachen/#Ehren%C3%A4mter).
 <div class="flex-grid slot">
