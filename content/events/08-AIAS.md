@@ -14,16 +14,21 @@ Jedes Jahr erkranken Tausende Menschen an Blutkrebs. Viele von ihnen sind auf ei
 Stammzellspende angewiesen – und vielleicht bist **genau DU** die Person, die ihrem
 genetischen Zwilling eine zweite Chance auf Leben schenken kann.
 
+
 Die Registrierung ist einfach:
 
 ✅ Wann? Dienstag, 08.12.  
+
 ✅ Wo? Foyer der Uni  
+
 ✅ Wie lange? Max. 10 Minuten  
+
 ✅ Wie? Wangenabstrich
 
 Warum ist das wichtig?
 
-• Eine Stammzellspende ist oft die einzige Heilungschance bei Blutkrebs.  
+• Eine Stammzellspende ist oft die einzige Heilungschance bei Blutkrebs. 
+ 
 • Jede:r, der sich registriert, erhöht die Chance, dass ein passende:r Spender:in gefunden wird.
 
 **Werde Teil der Lösung und mach mit!** Jede Registrierung zählt. Bring deine Freunde mit

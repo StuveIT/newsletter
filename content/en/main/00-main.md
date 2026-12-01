@@ -2,7 +2,8 @@
 title: "Dear fellow students"
 ---
 
-We hope you've had a good start to the new semester.
+The winter break and the New Year are approaching. We wish you all a wonderful (and hopefully not too stressful) time.
+
 
 ## News
 
@@ -11,7 +12,7 @@ We hope you've had a good start to the new semester.
 
  That's why we're looking for creative minds and hands among you. All students, artists, collectives, and initiatives are welcome to participate. Up to €100 in material costs will be reimbursed.We've extended the submission deadline. This is your chance to leave your mark — and showcase your art — on one of the walls!
 
-  ❗️**Submission deadline: November 30, 2026**
+  ❗️**Submission deadline: December 31, 2026**
 
   Are you interested in joining? You can find more information [on our website](https://cloud.uni-konstanz.de/index.php/apps/files/files/www.stuve-uni-kn.de/ausschreibung-bunte-arche/).
   <div class="flex-grid slot">
@@ -33,7 +34,7 @@ In particular, we are looking for people for:
 
 - Committee on Teaching and Continuing Education
 - Teaching Innovation Fund
-- Section Councils
+- Central Examination Board
 
 You can find more information about these and other committees -- and how to apply -- [on our website](https://www.stuve-uni-kn.de/mitmachen/#Ehren%C3%A4mter).
 <div class="flex-grid slot">
