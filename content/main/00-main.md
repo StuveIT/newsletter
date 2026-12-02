@@ -6,18 +6,12 @@ die Winterpause und das neue Jahr nahen. Wir wünschen euch eine schöne (und ho
 
 ## Aktuelles
 
-- **🎨 Künstler:innen für die Arche gesucht**  
-  Aus dem ehemaligen Asia-Bistro „Arche“ wird ein gemütlicher Aufenthalts- und Veranstaltungsraum für Studierende. Einrichtung und Nutzungskonzept heben sich schon jetzt vom Rest des Campus ab. Jetzt fehlt nur noch das, was einen Raum wirklich lebendig macht: Kunst an den Wänden.
+- **Plakatwände von Hochschulgruppen**
+  An den Plakatwänden für Hochschulgruppen hat jede **Hochschulgruppe** einen Platz und das Recht, **eigene** Plakate aufzuhängen. 
+  Bei einigen Hochschulgruppen werden die Plakate immer wieder abgerissen. In dem Zug: Lasst den Scheiß und respektiert die Pinnwände von Hochschulgruppen!
+  Selbst wenn du politisch nicht mit den Standpunkten der Gruppe d'accord bist, hast du zu respektieren, dass diese Hochschulgruppen existieren. 
 
-  Deshalb suchen wir kreative Köpfe und Hände unter euch. Mitmachen können alle Studierenden, Künstler:innen, Kollektive und Initiativen. Bis zu 100 € Materialkosten werden erstattet.
-  Wir haben die Einreichungsfrist verlängert. Das ist eure Chance, euch und eure Kunst an einer der Wände zu verewigen!
-
-  ❗️**Einreichungsfrist: 31.12.2026**
-
-  Du hast Interesse, mitzumachen? Mehr Infos findest du [auf unserer Webseite](https://www.stuve-uni-kn.de/ausschreibung-bunte-arche/).
-  <div class="flex-grid slot">
-    <a href="https://www.stuve-uni-kn.de/ausschreibung-bunte-arche/">Ausschreibung: Bunte Arche</a>
-  </div>
+  Achtet gerne auch, wenn ihr an den Pinnwänden vorbeilauft, ob jemand Sachen runterreißt oder Dinge aufhängt, die da nicht hingehören.
 
 - ☕ **StuVe-Café**  
   **Jeden Donnerstag Nachmittag findet in H301a das StuVe-Café statt.**

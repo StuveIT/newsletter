@@ -7,17 +7,13 @@ The winter break and the New Year are approaching. We wish you all a wonderful (
 
 ## News
 
-- **🎨 Artists Wanted for the Arche**  
-  The former Asian bistro "Arche" is being transformed into a cozy lounge and event space for students. The interior design and concept already set it apart from the rest of the campus. Now all that's missing is what truly brings a space to life: art on the walls.
+- **University Group Bulletin Boards**
+  On the bulletin boards designated for university groups, every **university group** has a space and the right to post **its own** posters. 
+  Some university groups have their posters torn down repeatedly. So here’s the deal: Cut the crap and respect the university group bulletin boards!
+  Even if you don’t agree with the group’s political views, you have to respect the fact that these university groups exist. 
 
- That's why we're looking for creative minds and hands among you. All students, artists, collectives, and initiatives are welcome to participate. Up to €100 in material costs will be reimbursed.We've extended the submission deadline. This is your chance to leave your mark — and showcase your art — on one of the walls!
+  Also, when you walk past the bulletin boards, please keep an eye out to see if anyone is tearing things down or putting up items that don’t belong there.
 
-  ❗️**Submission deadline: December 31, 2026**
-
-  Are you interested in joining? You can find more information [on our website](https://cloud.uni-konstanz.de/index.php/apps/files/files/www.stuve-uni-kn.de/ausschreibung-bunte-arche/).
-  <div class="flex-grid slot">
-    <a href="https://cloud.uni-konstanz.de/index.php/apps/files/files/www.stuve-uni-kn.de/ausschreibung-bunte-arche/">Call for Artists</a>
-  </div>
 
 - **☕ StuVe Café**  
   The StuVe Café takes place **every Thursday afternoon in H301a**.
