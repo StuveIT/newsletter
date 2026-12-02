@@ -14,8 +14,6 @@ Die Teilnahme ist anonym, dauert etwa 10 Minuten und ist bis Anfang Dezember mö
 Hier gelangen Sie zur Umfrage für unsere Gastronomie auf dem Campus:
 
 Mensa-Umfrage Gießberg, CampusCafé, BibCafé 
-https://umfrage.seezeit.com/index.php/120141?k=302
-
 Weitere Informationen zur Mensa-Umfrage finden Sie unter www.seezeit.com.
 
 Bei Fragen wenden Sie sich gerne an feedback@seezeit.com

@@ -14,8 +14,6 @@ Participation is anonymous, takes approximately 10 minutes and is possible until
 Here you will find the survey for our campus's gastronomic locations:
 
 Mensa-Survey Gießberg, CampusCafé, BibCafé
-https://umfrage.seezeit.com/index.php/120141?k=302&lang=en
-
 
 For more information about the survey, please visit www.seezeit.com.
 
